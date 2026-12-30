@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <title>CreatorPilot AI — Your content, on autopilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="overview"><span class="brand-mark">✳</span><span>creator<span class="brand-light">pilot</span></span><sup>AI</sup></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav">
+        <button class="nav-link active" data-page="overview"><span>▦</span> Overview</button>
+        <button class="nav-link" data-page="create"><span>✦</span> Create content</button>
+        <button class="nav-link" data-page="drafts"><span>▤</span> Drafts <b class="nav-count" id="draftCount">2</b></button>
+        <button class="nav-link" data-page="calendar"><span>▦</span> Calendar</button>
+        <button class="nav-link" data-page="analytics"><span>⌁</span> Analytics</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="plan-card"><div class="plan-icon">✧</div><strong>Creator plan</strong><p>Your demo workspace is ready.</p><div class="plan-meter"><i></i></div><small>2 of 10 demo drafts used</small></div>
+        <button class="nav-link" data-page="settings"><span>⚙</span> Settings</button>
+        <div class="profile"><div class="avatar">CP</div><div><strong>Creator Studio</strong><small>Free workspace</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="pageName">Overview</strong></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">All systems ready</span><button class="help-btn" id="helpBtn">? <span>Help</span></button><div class="avatar small">CP</div></div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="welcome-row"><div><div class="eyebrow">TUESDAY, YOUR CREATOR HQ</div><h1>Your content, <em>in motion.</em></h1><p class="subheading">A little progress every day adds up. Here's what's happening.</p></div><button class="primary-btn" data-go="create">＋ Create content</button></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Drafts waiting</span><span class="stat-icon amber">▤</span></div><strong id="statDrafts">2</strong><small><i class="positive">●</i> Ready for your review</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Scheduled posts</span><span class="stat-icon green">◷</span></div><strong>5</strong><small>Across your channels</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Views this week</span><span class="stat-icon blue">↗</span></div><strong>24.8k</strong><small><i class="positive">↗ 12.6%</i> vs last week</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Content made</span><span class="stat-icon violet">✦</span></div><strong id="statMade">8</strong><small>Keep your momentum going</small></article>
+        </div>
+        <div class="section-heading"><div><h2>Your content board</h2><p>Review what needs attention and what's coming next.</p></div><button class="text-btn" data-go="drafts">View all drafts ↗</button></div>
+        <div class="board-grid">
+          <div class="board-column"><div class="column-head"><span class="column-dot orange"></span><strong>Needs your review</strong><span class="pill">2</span></div><div id="overviewDrafts" class="draft-stack"></div></div>
+          <div class="board-column"><div class="column-head"><span class="column-dot blue-dot"></span><strong>In progress</strong><span class="pill">1</span></div><div class="mini-task"><div class="task-thumb thumb-blue">✦</div><div><strong>5 habits that save money</strong><small>Writing your script · Reel</small></div><span class="live-dot"></span></div></div>
+          <div class="board-column"><div class="column-head"><span class="column-dot green-dot"></span><strong>Scheduled</strong><span class="pill">2</span></div><div class="mini-task"><div class="task-thumb thumb-green">◷</div><div><strong>Budgeting made simple</strong><small>Today · 7:30 PM</small></div></div><div class="mini-task"><div class="task-thumb thumb-purple">▧</div><div><strong>3 money myths</strong><small>Friday · 9:00 AM</small></div></div></div>
+        </div>
+        <div class="bottom-grid"><article class="panel autopilot-panel"><div class="panel-title"><div><span class="eyebrow">YOUR WORKFLOW</span><h2>Keep your creative engine on.</h2></div><span class="big-spark">✳</span></div><p>Plan ideas, shape your story and prepare content for the right moment. You stay in control at every step.</p><div class="workflow"><span><b>01</b> Idea</span><i>→</i><span><b>02</b> Create</span><i>→</i><span><b>03</b> Review</span><i>→</i><span><b>04</b> Publish</span></div><button class="secondary-btn" data-go="create">Start creating →</button></article>
+          <article class="panel performance-panel"><div class="panel-title"><div><span class="eyebrow">QUICK INSIGHT</span><h2>Weekly reach</h2></div><span class="trend">↗ 12.6%</span></div><div class="reach-number">24,860 <small>views</small></div><div class="chart" aria-label="Weekly views chart"><i style="height:35%"></i><i style="height:49%"></i><i style="height:42%"></i><i style="height:65%"></i><i style="height:57%"></i><i style="height:78%"></i><i style="height:94%"></i></div><div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></article></div>
+      </section>
+
+      <section class="page" id="page-create">
+        <div class="page-intro"><div class="eyebrow">THE CREATIVE STUDIO</div><h1>Make something <em>worth sharing.</em></h1><p class="subheading">Choose a format and turn an idea into a ready-to-review draft.</p></div>
+        <div class="create-layout"><div class="panel create-form"><div class="field-label">What are we creating?</div><div class="format-options"><button class="format-option selected" data-format="Reel"><span>▣</span><b>Short video</b><small>Reels & Shorts</small></button><button class="format-option" data-format="Carousel"><span>▧</span><b>Carousel</b><small>Swipeable slides</small></button><button class="format-option" data-format="Caption"><span>✎</span><b>Caption</b><small>Post copy</small></button></div>
+          <label class="field-label" for="topic">What's your topic?</label><textarea id="topic" rows="3" placeholder="e.g. 5 simple habits to save money every month"></textarea>
+          <div class="two-fields"><div><label class="field-label" for="niche">Your niche</label><select id="niche"><option>Personal finance</option><option>Education</option><option>Fitness & wellness</option><option>Food & cooking</option><option>Travel</option><option>Technology</option><option>Motivation</option><option>Other</option></select></div><div><label class="field-label" for="tone">Content tone</label><select id="tone"><option>Friendly & clear</option><option>Bold & energetic</option><option>Educational</option><option>Funny & playful</option><option>Professional</option></select></div></div>
+          <label class="field-label" for="audience">Who is it for? <span class="optional">Optional</span></label><input id="audience" placeholder="e.g. Students and young professionals">
+          <button class="primary-btn generate-btn" id="generateBtn">✦ Generate a draft <span>→</span></button><p class="microcopy">Demo mode: creates a sample draft in your browser. No AI service is connected.</p>
+        </div><aside class="panel tips-panel"><div class="tip-icon">✧</div><h3>A good idea starts small.</h3><p>Try a specific question, a surprising fact or a useful step-by-step tip.</p><div class="example-idea"><small>TRY THIS</small><strong>“3 things I wish I knew before my first salary”</strong><button class="text-btn" id="useExample">Use this idea ↗</button></div><div class="safe-note">✦ <span><b>You stay in control.</b><br>Every draft is saved for your review. Nothing is published automatically.</span></div></aside></div>
+        <div class="generated-area" id="generatedArea" hidden></div>
+      </section>
+
+      <section class="page" id="page-drafts"><div class="page-intro"><div class="eyebrow">YOUR REVIEW QUEUE</div><h1>Drafts & <em>ideas.</em></h1><p class="subheading">Your content stays here until you decide what happens next.</p></div><div class="filter-row"><div class="filter-tabs"><button class="filter-tab active" data-filter="All">All drafts</button><button class="filter-tab" data-filter="Needs review">Needs review</button><button class="filter-tab" data-filter="Approved">Approved</button><button class="filter-tab" data-filter="Rejected">Rejected</button></div><button class="secondary-btn" data-go="create">＋ New draft</button></div><div class="draft-list" id="draftList"></div></section>
+
+      <section class="page" id="page-calendar"><div class="page-intro"><div class="eyebrow">PLAN AHEAD</div><h1>Your content <em>calendar.</em></h1><p class="subheading">A simple view of the posts in your demo schedule.</p></div><div class="panel calendar-panel"><div class="calendar-head"><div><h2>December 2026</h2><p>Sample publishing plan</p></div><div><button class="icon-btn" id="prevMonth">‹</button><button class="icon-btn" id="nextMonth">›</button></div></div><div class="calendar-grid" id="calendarGrid"></div></div></section>
+
+      <section class="page" id="page-analytics"><div class="page-intro"><div class="eyebrow">LEARN & IMPROVE</div><h1>Numbers with <em>a purpose.</em></h1><p class="subheading">Example analytics to show how your creator dashboard can look.</p></div><div class="stats-grid analytics-stats"><article class="stat-card"><div class="stat-top"><span>Total views</span><span class="stat-icon blue">↗</span></div><strong>84.2k</strong><small><i class="positive">↗ 18.4%</i> this month</small></article><article class="stat-card"><div class="stat-top"><span>Engagement</span><span class="stat-icon green">♡</span></div><strong>6.8%</strong><small>Average interaction rate</small></article><article class="stat-card"><div class="stat-top"><span>Posts published</span><span class="stat-icon amber">▤</span></div><strong>26</strong><small>Across connected channels</small></article><article class="stat-card"><div class="stat-top"><span>Best time</span><span class="stat-icon violet">◷</span></div><strong>7:30 PM</strong><small>Based on sample data</small></article></div><div class="panel analytics-panel"><div><h2>Views over the week</h2><p>Illustrative demo data</p></div><div class="large-bars"><div><span style="height:40%"></span><small>Mon</small></div><div><span style="height:57%"></span><small>Tue</small></div><div><span style="height:48%"></span><small>Wed</small></div><div><span style="height:72%"></span><small>Thu</small></div><div><span style="height:62%"></span><small>Fri</small></div><div><span style="height:86%"></span><small>Sat</small></div><div><span style="height:100%"></span><small>Sun</small></div></div></div></section>
+
+      <section class="page" id="page-settings"><div class="page-intro"><div class="eyebrow">MAKE IT YOURS</div><h1>Workspace <em>settings.</em></h1><p class="subheading">Manage the basics of your demo workspace.</p></div><div class="panel settings-panel"><div class="setting-row"><div><b>Workspace name</b><small>The name shown in your creator space.</small></div><input value="Creator Studio" id="workspaceName"></div><div class="setting-row"><div><b>Default content niche</b><small>Used as the starting point for new drafts.</small></div><select><option>Personal finance</option><option>Education</option><option>Technology</option><option>Other</option></select></div><div class="setting-row"><div><b>Publishing approval</b><small>Keep approval on before anything is published.</small></div><span class="enabled-label">Always on ✓</span></div><div class="integration-note"><b>Social connections</b><p>No social accounts are connected in this demo. A secure backend and official platform integrations are needed to connect accounts and publish posts.</p></div><button class="primary-btn" id="saveSettings">Save settings</button></div></section>
+      <footer class="footer"><span>✳ creatorpilot AI</span><span>Demo workspace · Your ideas stay yours.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="modal-symbol">✦</div><h2 id="modalTitle">Draft preview</h2><p id="modalText"></p><div class="modal-actions"><button class="secondary-btn" id="modalCancel">Close</button><button class="primary-btn" id="modalConfirm">Approve draft</button></div></div></div>
+  <script src="game.js"></script>
+</body>
+</html>
